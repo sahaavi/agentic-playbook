@@ -11,8 +11,8 @@ build-dir = "book"
 [output.html]
 default-theme = "light"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/avisaha/agentic-playbook"
-edit-url-template = "https://github.com/avisaha/agentic-playbook/edit/main/{path}"
+git-repository-url = "https://github.com/sahaavi/agentic-playbook"
+edit-url-template = "https://github.com/sahaavi/agentic-playbook/edit/main/{path}"
 no-section-label = false
 additional-js = []
 additional-css = []

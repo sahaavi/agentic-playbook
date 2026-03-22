@@ -2,7 +2,7 @@
 
 > From first prompt to production agent teams — master agentic software engineering with Claude Code, Codex CLI, and beyond.
 
-**[Read the book online](https://avisaha.github.io/agentic-playbook/)**
+**[Read the book online](https://sahaavi.github.io/agentic-playbook/)**
 
 ## What This Is
 
@@ -23,7 +23,7 @@ A structured, practice-first book teaching **agentic software engineering** — 
 
 ## Quick Start
 
-**Read online:** [avisaha.github.io/agentic-playbook](https://avisaha.github.io/agentic-playbook/)
+**Read online:** [sahaavi.github.io/agentic-playbook](https://sahaavi.github.io/agentic-playbook/)
 
 **Read locally:**
 ```bash
@@ -31,7 +31,7 @@ A structured, practice-first book teaching **agentic software engineering** — 
 cargo install mdbook  # or download from https://github.com/rust-lang/mdBook/releases
 
 # Clone and serve
-git clone https://github.com/avisaha/agentic-playbook.git
+git clone https://github.com/sahaavi/agentic-playbook.git
 cd agentic-playbook
 mdbook serve --open
 ```
