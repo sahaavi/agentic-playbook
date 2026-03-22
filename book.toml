@@ -1,0 +1,18 @@
+[book]
+title = "The Agentic Developer's Playbook"
+authors = ["Agentic Playbook Contributors"]
+description = "From first prompt to production agent teams — master agentic software engineering with Claude Code, Codex CLI, and beyond."
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/avisaha/agentic-playbook"
+edit-url-template = "https://github.com/avisaha/agentic-playbook/edit/main/{path}"
+no-section-label = false
+additional-js = []
+additional-css = []
