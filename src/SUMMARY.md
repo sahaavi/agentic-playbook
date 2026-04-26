@@ -84,7 +84,6 @@
   - [Code Review](./reference/prompts/code-review.md)
   - [Refactoring](./reference/prompts/refactoring.md)
   - [Exploration](./reference/prompts/exploration.md)
-  - [GitHub Profile README Refresh](./reference/prompts/github-profile-readme-refresh.md)
 - [Troubleshooting]()
   - [Agent Ignores Conventions](./reference/troubleshooting/agent-ignores-conventions.md)
   - [Agent Goes Off Track](./reference/troubleshooting/agent-goes-off-track.md)
